@@ -4,25 +4,25 @@
       "id": "A1",
       "nome": "Leão",
       "especie": "Panthera leo",
-      "imagem": "https://th.bing.com/th/id/R.7beb7f3d4fde5ac490166a152adf32df?rik=YGCztoZJrrCjiw&pid=ImgRaw&r=0"
+      "imagem": "https://tse4.mm.bing.net/th/id/OIP.Xj_XB9KGp8Oon6kxGo69OgHaE-?rs=1&pid=ImgDetMain&o=7&rm=3"
     },
     {
       "id": "A2",
       "nome": "Elefante",
       "especie": "Loxodonta africana",
-      "imagem": "https://source.unsplash.com/random/300x200/?elephant"
+      "imagem": "https://tse2.mm.bing.net/th/id/OIP.kuU9NdWUKRmaSWRQfCwjuQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
     },
     {
       "id": "A3",
       "nome": "Pinguim Imperador",
       "especie": "Aptenodytes forsteri",
-      "imagem": "https://source.unsplash.com/random/300x200/?penguin"
+      "imagem": "https://tse2.mm.bing.net/th/id/OIP.fkOF_e-bVihOP-3W87OgfgHaE_?rs=1&pid=ImgDetMain&o=7&rm=3"
     },
     {
       "id": "A4",
       "nome": "Girafa",
       "especie": "Giraffa camelopardalis",
-      "imagem": "https://source.unsplash.com/random/300x200/?giraffe"
+      "imagem": "https://tse2.mm.bing.net/th/id/OIP.u6PrWSuH6MZGLnVcEv6VKwHaEo?rs=1&pid=ImgDetMain&o=7&rm=3"
     }
   ],
   "livros": [
@@ -31,28 +31,28 @@
       "titulo": "O Senhor dos Anéis",
       "autor": "J.R.R. Tolkien",
       "ano": 1954,
-      "capa": "https://source.unsplash.com/random/300x200/?fantasy,book"
+      "capa": "https://http2.mlstatic.com/D_NQ_NP_657645-MLB51379369335_092022-F.jpg"
     },
     {
       "id": "L2",
       "titulo": "1984",
       "autor": "George Orwell",
       "ano": 1949,
-      "capa": "https://source.unsplash.com/random/300x200/?dystopian,book"
+      "capa": "https://tse4.mm.bing.net/th/id/OIP.6kvQKqFJuRAduG9xFb6CUwHaLd?rs=1&pid=ImgDetMain&o=7&rm=3"
     },
     {
       "id": "L3",
       "titulo": "Dom Quixote",
       "autor": "Miguel de Cervantes",
       "ano": 1605,
-      "capa": "https://source.unsplash.com/random/300x200/?classic,book"
+      "capa": "https://tse1.mm.bing.net/th/id/OIP.cHvwABogsVcbK-z6dJEYrAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3"
     },
     {
       "id": "L4",
       "titulo": "Fahrenheit 451",
       "autor": "Ray Bradbury",
       "ano": 1953,
-      "capa": "https://source.unsplash.com/random/300x200/?sci-fi,book"
+      "capa": "https://1.bp.blogspot.com/-eNtmKngN-P8/WMg0S48J0aI/AAAAAAAAT-w/BH7pXfT4ERsK1JoTQbjepizToHa-70-2gCLcB/s1600/fahrenheit-451-ray-bradbury-bomero-quema-libros.jpeg"
     }
   ],
   "pessoas": [
@@ -61,28 +61,28 @@
       "nome": "Marie Curie",
       "nascimento": "1867-11-07",
       "area": "Física e Química",
-      "foto": "https://tse2.mm.bing.net/th/id/OIP.eM1mRgpBI6TjIE0T2kvPRQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+      "foto": "https://tse2.mm.bing.net/th/id/OIP.KdE4u5R9JjSC2cTCMHkFegHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
     },
     {
       "id": "P2",
       "nome": "Albert Einstein",
       "nascimento": "1879-03-14",
       "area": "Física",
-      "foto": "https://source.unsplash.com/random/300x200/?scientist,man"
+      "foto": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Albert_Einstein_1947.jpg/1200px-Albert_Einstein_1947.jpg"
     },
     {
       "id": "P3",
       "nome": "Ada Lovelace",
       "nascimento": "1815-12-10",
       "area": "Matemática e Computação",
-      "foto": "https://source.unsplash.com/random/300x200/?vintage,woman,computer"
+      "foto": "https://tse1.mm.bing.net/th/id/OIP.rY-wLjoK4_TSJQlqXS9yigHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
     },
     {
       "id": "P4",
       "nome": "Isaac Newton",
       "nascimento": "1643-01-04",
       "area": "Física e Matemática",
-      "foto": "https://source.unsplash.com/random/300x200/?vintage,scientist"
+      "foto": "https://cdn.britannica.com/08/3008-050-B3EE2D0D/Godfrey-Kneller-Isaac-Newton-portrait-1689.jpg"
     }
   ]
 }

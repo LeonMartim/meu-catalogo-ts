@@ -1,5 +1,6 @@
 import type { DataItem } from "../types";
 import { useFavorites } from "../context/FavoritesContext";
+import { FavoriteButton } from "./FavoriteButton";
 
 interface CardProps {
   item: DataItem;
@@ -37,15 +38,22 @@ export default function Card({ item }: CardProps) {
   };
 
   return (
-    <div style={{ border: "1px solid gray", padding: "1rem", margin: "0.5rem" }}>
-      {"nome" in item && <h3>{item.nome}</h3>}
+    <div style={{
+    display: "grid",
+    gridTemplateColumns: "repeat(auto-fill, minmax(250px, 1fr))",
+    gap: "1rem",
+    padding: "1rem"
+  }}>
+      <div style={{ display: "flex", flexDirection: "row"}}>
+        {"nome" in item && <h3>{item.nome}</h3>}
+        <FavoriteButton
+        isFavorite={isFavorite(item)}
+        onClick={() => toggleFavorite(item)}/>
+        </div>
       {"titulo" in item && <h3>{item.titulo}</h3>}
 
       {renderContent()}
 
-      <button onClick={() => toggleFavorite(item)}>
-        {isFavorite(item) ? "Remover dos Favoritos" : "Adicionar aos Favoritos"}
-      </button>
     </div>
   );
 }

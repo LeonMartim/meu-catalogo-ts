@@ -5,8 +5,8 @@ import type { Animal } from "../types";
 export default function Animais() {
   return (
     <div>
-      <h2>Animais</h2>
-      <div style={{ display: "flex", flexWrap: "wrap" }}>
+      <h1 style={{ margin: "2.7rem", color: "#b1d51fff" }}>Animais</h1>
+      <div style={{ display: "flex", flexWrap: "wrap", margin: "2rem" }}>
         {data.animais.map((animal: Animal) => (
           <Card key={animal.id} item={animal} />
         ))}

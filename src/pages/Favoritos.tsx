@@ -6,11 +6,11 @@ export default function Favoritos() {
 
   return (
     <div>
-      <h2>Favoritos</h2>
+      <h1 style={{ margin: "2.7rem", color: "#b1d51fff" }} >Favoritos</h1>
       {favorites.length === 0 ? (
         <p>Nenhum item favoritado.</p>
       ) : (
-        <div style={{ display: "flex", flexWrap: "wrap" }}>
+        <div style={{ display: "flex", flexWrap: "wrap", margin: "2rem" }}>
           {favorites.map((item) => (
             <Card key={item.id} item={item} />
           ))}

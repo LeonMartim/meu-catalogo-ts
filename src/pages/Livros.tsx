@@ -5,8 +5,8 @@ import type { Livro } from "../types";
 export default function Livros() {
   return (
     <div>
-      <h2>Livros</h2>
-      <div style={{ display: "flex", flexWrap: "wrap" }}>
+      <h1 style={{ margin: "2.7rem", color: "#b1d51fff" }} >Livros</h1>
+      <div style={{ display: "flex", flexWrap: "wrap", margin: "2rem"}}>
         {data.livros.map((livro: Livro) => (
           <Card key={livro.id} item={livro} />
         ))}
